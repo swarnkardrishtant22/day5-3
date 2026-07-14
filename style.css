@@ -1,0 +1,148 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+main{
+    display: flex;
+    height: 100%;
+    position: relative;
+}
+.left{
+      height: 100%;
+      width: 50%;
+      background-color: #FDFDFC;
+}
+.left header{
+    display: flex;
+    margin-left: 40px;
+    gap: 100px;
+    margin-top: 20px;
+}
+.left h1{
+    color:#0F2B21 ;
+}
+input{
+    border-radius: 20px;
+    border-style: none;
+    background: #EEEDED;
+    padding:5px 50px;
+}
+.left section h1{
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 50px;
+    margin-top:170px ;
+    margin-left: 50px;
+    font-family:serif;
+
+}
+.left section{
+       display: flex;
+       gap: 200px;
+       align-items: start;
+}
+.left section ul{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+   
+}
+
+
+.left section li{
+    font-size: 20px;
+    
+}
+.center img{
+    position:absolute;
+    height: 90%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+}
+
+
+.right{
+      height: 100%;
+      width: 50%;
+      background-color: #0F2B21;
+}
+.right nav{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+nav h3{
+    color: #EEEDED;
+    font-weight: 400;
+}
+.right section h1{
+    color: #EEEDED;
+    margin-top: 15% ;
+    margin-left: 40%;
+    font-size: 50px;
+    font-weight: 400;
+}
+.mid img{
+    height: 150px;
+    margin-top:50px ;
+}
+.mid{
+display: flex;
+margin-left: 40%;
+gap: 20px;
+}
+.mid .text{
+    display: flex;
+    flex-direction: column;
+   margin-top: 40px;
+    
+}
+.mid .text h3{
+    color: #EEEDED;
+    margin-top: 20px;
+    font-weight: 100;
+    font-size: 15px;
+}
+.des{
+    display: flex;
+}
+.des i{
+    color: #D2B784;
+    font-size: 30px;
+}
+.btm{
+     margin-left: 40%;
+     color: #EEEDED;
+     
+}
+.btm h1{
+    margin-top: 50px;
+    font-weight: 200;
+    color: #D2B784;
+}
+.btm h3{
+     margin-top: 10px;
+    font-weight: 100;
+}
+.btm .tonggle{
+    margin-top: 30px;
+}
+.btm .tonggle i{
+    color: #D2B784;
+}
+button{
+    margin-top:30px ;
+    color: #EEEDED;
+    background: #D2B784;
+    padding: 20px 40px;
+    border-radius: 20px;
+    font-size: 20px;
+}
+
